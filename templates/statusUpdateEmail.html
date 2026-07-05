@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body { font-family: Arial, sans-serif; background-color: #f4f4f4; margin: 0; padding: 0; }
+  .container { max-width: 600px; margin: 20px auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+  .header { background-color: #1A3C5E; padding: 20px; text-align: center; color: white; }
+  .content { padding: 30px; line-height: 1.6; color: #333333; }
+  .footer { background-color: #f4f4f4; padding: 15px; text-align: center; font-size: 12px; color: #777777; }
+  .status-badge { background-color: #E84545; color: white; padding: 5px 15px; border-radius: 15px; font-weight: bold; display: inline-block; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h2>Service Update</h2>
+    </div>
+    <div class="content">
+      <p>Hi <strong>{{name}}</strong>,</p>
+      <p>There is an update on your <strong style="color: #1A3C5E;">{{issueType}}</strong> service request.</p>
+      <p>Current Status: <span class="status-badge">{{status}}</span></p>
+      <p>You can track further details by logging into your AutoCare dashboard.</p>
+    </div>
+    <div class="footer">
+      <p>&copy; 2026 AutoCare. All rights reserved.</p>
+      <p>Contact: support@autocare.com | 1-800-AUTOCARE</p>
+    </div>
+  </div>
+</body>
+</html>
