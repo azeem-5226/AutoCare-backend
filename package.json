@@ -26,6 +26,7 @@
     "node-cron": "^3.0.3",
     "nodemailer": "^6.9.7",
     "pdf-lib": "^1.17.1",
+    "streamifier": "^0.1.1",
     "xss-clean": "^0.1.4"
   },
   "devDependencies": {
